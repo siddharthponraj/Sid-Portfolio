@@ -1,0 +1,9 @@
+.agents/
+.env
+node_modules/
+dist/
+*.tsbuildinfo
+.claude
+
+# Working Blender scenes, 39 MB: the site only needs public/assets/models
+Blender/
