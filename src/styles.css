@@ -765,11 +765,6 @@ dd {
   height: 96%;
   object-fit: contain;
   object-position: bottom;
-  filter: grayscale(1);
-  transition: filter 0.8s var(--ease);
-}
-.portrait:hover img {
-  filter: grayscale(0);
 }
 .about-copy p {
   max-width: 60ch;
